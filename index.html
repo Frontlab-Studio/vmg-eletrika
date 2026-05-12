@@ -1,0 +1,1259 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>
+      Engenharia Elétrica e Automação Residencial em Londrina | VMG Eletrika
+    </title>
+    <meta
+      name="description"
+      content="Eleve o padrão da sua residência em Londrina e região. Projetos elétricos rigorosos e automação residencial invisível. Conforto e máxima segurança para sua família."
+    />
+    <meta name="theme-color" content="#0B0F19" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@400;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="preload"
+      as="image"
+      href="assets/media/img/hero-mobile.webp"
+      media="(max-width: 768px)"
+      fetchpriority="high"
+    />
+    <link
+      rel="preload"
+      as="image"
+      href="assets/media/img/hero.webp"
+      media="(min-width: 769px)"
+      fetchpriority="high"
+    />
+
+    <link
+      rel="shortcut icon"
+      href="assets/media/svg/favicon.png"
+      type="image/x-png"
+    />
+
+    <link rel="stylesheet" href="assets/resete.css" />
+    <link rel="stylesheet" href="assets/main.css" />
+
+    <script src="assets/app.js" defer></script>
+  </head>
+  <body>
+    <header class="header" id="main-header">
+      <div class="header__container">
+        <button
+          class="header__menu-btn"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+          aria-label="Abrir menu de navegação principal"
+        >
+          <span class="header__menu-icon"></span>
+        </button>
+
+        <nav
+          class="header__nav"
+          id="primary-nav"
+          aria-label="Navegação Principal"
+        >
+          <ul class="nav__list nav__list--left">
+            <li class="nav__item">
+              <a href="#servicos" class="nav__link">Especialidades</a>
+            </li>
+            <li class="nav__item">
+              <a href="#automacao" class="nav__link">Casa Inteligente</a>
+            </li>
+            <li class="nav__item">
+              <a href="#sobre" class="nav__link">Autoridade</a>
+            </li>
+          </ul>
+
+          <div class="header__logo">
+            <a href="#" aria-label="Página Inicial da VMG Eletrika - Londrina">
+              <img
+                src="assets/media/svg/logo.png"
+                alt="Logo VMG Eletrika"
+                width="90"
+                height="30"
+                class="header__logo-img"
+                decoding="async"
+              />
+            </a>
+          </div>
+
+          <ul class="nav__list nav__list--right">
+            <li class="nav__item">
+              <a href="#portfolio" class="nav__link">Portfólio</a>
+            </li>
+            <li class="nav__item">
+              <a href="#depoimentos" class="nav__link">Avaliações</a>
+            </li>
+            <li class="nav__item">
+              <a
+                href="https://wa.me/5543974006688?text=Ol%C3%A1!%20Estou%20no%20site%20da%20VMG%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20t%C3%A9cnica."
+                id="cta-header-whats"
+                class="nav__button track-conversion-btn"
+                data-conversion="whatsapp_lead"
+                data-location="header_nav"
+                data-tracker="frontlab-analytics-v1"
+                aria-label="Agendar avaliação técnica via WhatsApp"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Agendar Avaliação
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section
+        class="hero"
+        id="inicio"
+        aria-label="Introdução aos serviços de engenharia elétrica e automação em Londrina"
+      >
+        <picture class="hero__background">
+          <source
+            media="(max-width: 768px)"
+            srcset="assets/media/img/hero-mobile.avif"
+            type="image/avif"
+            width="768"
+            height="1365"
+          />
+          <source
+            media="(max-width: 768px)"
+            srcset="assets/media/img/hero-mobile.webp"
+            type="image/webp"
+            width="768"
+            height="1365"
+          />
+
+          <source
+            media="(min-width: 769px)"
+            srcset="assets/media/img/hero.avif"
+            type="image/avif"
+            width="1920"
+            height="1080"
+          />
+          <source
+            media="(min-width: 769px)"
+            srcset="assets/media/img/hero.webp"
+            type="image/webp"
+            width="1920"
+            height="1080"
+          />
+
+          <img
+            src="assets/media/img/hero.jpg"
+            alt="Ambiente de alto padrão com iluminação automatizada em Londrina"
+            class="hero__image"
+            width="1920"
+            height="1080"
+            fetchpriority="high"
+            loading="eager"
+            decoding="sync"
+          />
+        </picture>
+
+        <div class="hero__container">
+          <div class="hero__content">
+            <span class="hero__badge"
+              >Proteção Patrimonial & Conforto Acústico/Luminoso</span
+            >
+            <h1 class="hero__title">
+              Engenharia Elétrica e Automação Residencial em Londrina.
+            </h1>
+            <p class="hero__description">
+              Projetos elétricos rigorosos e automação invisível que elevam o
+              padrão do seu lar. Elimine riscos de curto-circuito e assuma o
+              controle do seu ambiente em Londrina e região.
+            </p>
+            <div class="hero__actions">
+              <a
+                href="https://wa.me/5543974006688"
+                id="cta-hero-whats"
+                class="hero__button hero__button--primary track-conversion-btn"
+                data-conversion="whatsapp_lead"
+                data-location="hero_section"
+                data-tracker="frontlab-analytics-v1"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Falar com um Especialista
+              </a>
+              <a
+                href="#servicos"
+                class="hero__button hero__button--secondary"
+                aria-label="Rolar para a seção de Padrão Técnico"
+              >
+                Explorar Padrão Técnico
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="features" id="automacao" aria-labelledby="features-title">
+        <div class="features__container">
+          <header class="features__header">
+            <h2 class="features__title" id="features-title">
+              O luxo invisível da automação residencial.
+            </h2>
+            <p class="features__subtitle">
+              Reduza a fricção da sua rotina. Uma infraestrutura que se adapta
+              ao seu estilo de vida, garantindo que a tecnologia trabalhe por
+              você.
+            </p>
+          </header>
+
+          <div class="features__grid">
+            <article class="features__card features__card--large scroll-reveal">
+              <div class="features__icon">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="32"
+                  height="32"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <path
+                    d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"
+                  ></path>
+                  <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+                  <line x1="12" y1="19" x2="12" y2="22"></line>
+                </svg>
+              </div>
+              <h3 class="features__card-title">Comando de Voz Nativo</h3>
+              <p class="features__card-desc">
+                Ecossistema totalmente sincronizado com Alexa. Acione rotinas de
+                cinema, jantar ou descanso profundo com apenas uma instrução
+                vocal.
+              </p>
+            </article>
+
+            <article class="features__card scroll-reveal">
+              <div class="features__icon">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="32"
+                  height="32"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <line x1="9" y1="18" x2="15" y2="18"></line>
+                  <line x1="10" y1="22" x2="14" y2="22"></line>
+                  <path
+                    d="M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0 0 18 8 6 6 0 0 0 6 8c0 1 .23 2.23 1.5 3.5A4.61 4.61 0 0 1 8.91 14"
+                  ></path>
+                </svg>
+              </div>
+              <h3 class="features__card-title">Cenários Luminotécnicos</h3>
+              <p class="features__card-desc">
+                Dimerização inteligente que respeita seu ciclo circadiano.
+                Ambientes que transitam de espaços de foco para áreas de
+                relaxamento em segundos.
+              </p>
+            </article>
+
+            <article class="features__card scroll-reveal">
+              <div class="features__icon">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="32"
+                  height="32"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <line x1="12" y1="2" x2="12" y2="22"></line>
+                  <path d="m20 16-4-4 4-4"></path>
+                  <path d="m4 8 4 4-4 4"></path>
+                  <path d="m16 22-4-4-4 4"></path>
+                  <path d="m8 2 4 4 4-4"></path>
+                </svg>
+              </div>
+              <h3 class="features__card-title">Estabilidade Térmica</h3>
+              <p class="features__card-desc">
+                Antecipe o conforto. Acione a climatização dos quartos
+                diretamente do carro, chegando em um ambiente com a temperatura
+                exata que você deseja.
+              </p>
+            </article>
+
+            <article class="features__card scroll-reveal">
+              <div class="features__icon">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="32"
+                  height="32"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                </svg>
+              </div>
+              <h3 class="features__card-title">Blindagem Digital</h3>
+              <p class="features__card-desc">
+                Simulação de presença orgânica para viagens e monitoramento em
+                tempo real. A tranquilidade de ter os olhos na sua casa de
+                qualquer lugar.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="services" id="servicos" aria-labelledby="services-title">
+        <div class="services__container">
+          <header class="services__header scroll-reveal">
+            <span class="services__badge">Rigor Normativo NBR 5410</span>
+            <h2 class="services__title" id="services-title">
+              A Engenharia Elétrica por trás do conforto.
+            </h2>
+            <p class="services__subtitle">
+              Sistemas de alto desempenho exigem fundações seguras. Erradicamos
+              falhas e sobrecargas através de infraestruturas projetadas
+              milimetricamente.
+            </p>
+          </header>
+
+          <div class="services__showcase">
+            <article class="services__card is-active" tabindex="0">
+              <div class="services__card-content">
+                <h3 class="services__card-title">
+                  01. Arquitetura de Quadros (QDC)
+                </h3>
+                <p class="services__card-desc">
+                  Reestruturação completa do coração da sua casa. Balanceamento
+                  de fases, identificação técnica e eliminação de gambiarras.
+                </p>
+              </div>
+              <div class="services__card-image">
+                <picture>
+                  <source
+                    srcset="assets/media/img/servico-residencial.avif"
+                    type="image/avif"
+                  />
+                  <source
+                    srcset="assets/media/img/servico-residencial.webp"
+                    type="image/webp"
+                  />
+                  <img
+                    src="assets/media/img/servico-residencial.jpg"
+                    alt="Execução técnica de QDC"
+                    loading="lazy"
+                    decoding="async"
+                    width="800"
+                    height="600"
+                  />
+                </picture>
+              </div>
+            </article>
+
+            <article class="services__card" tabindex="0">
+              <div class="services__card-content">
+                <h3 class="services__card-title">
+                  02. Infraestrutura Predial Avançada
+                </h3>
+                <p class="services__card-desc">
+                  Soluções para condomínios e áreas comuns. Adequações rigorosas
+                  ao padrão Copel, evitando multas e interrupções bruscas.
+                </p>
+              </div>
+              <div class="services__card-image">
+                <picture>
+                  <source
+                    srcset="assets/media/img/servico-predial.avif"
+                    type="image/avif"
+                  />
+                  <source
+                    srcset="assets/media/img/servico-predial.webp"
+                    type="image/webp"
+                  />
+                  <img
+                    src="assets/media/img/servico-predial.jpg"
+                    alt="Instalação de eletrocalhas"
+                    loading="lazy"
+                    decoding="async"
+                    width="800"
+                    height="600"
+                  />
+                </picture>
+              </div>
+            </article>
+
+            <article class="services__card" tabindex="0">
+              <div class="services__card-content">
+                <h3 class="services__card-title">
+                  03. Valorização Luminotécnica
+                </h3>
+                <p class="services__card-desc">
+                  A iluminação correta valoriza a marcenaria e o gesso.
+                  Dimensionamos e instalamos perfis de LED e spots com precisão.
+                </p>
+              </div>
+              <div class="services__card-image">
+                <picture>
+                  <source
+                    srcset="assets/media/img/servico-iluminacao.avif"
+                    type="image/avif"
+                  />
+                  <source
+                    srcset="assets/media/img/servico-iluminacao.webp"
+                    type="image/webp"
+                  />
+                  <img
+                    src="assets/media/img/servico-iluminacao.jpg"
+                    alt="Projeto luminotécnico"
+                    loading="lazy"
+                    decoding="async"
+                    width="800"
+                    height="600"
+                  />
+                </picture>
+              </div>
+            </article>
+
+            <article class="services__card" tabindex="0">
+              <div class="services__card-content">
+                <h3 class="services__card-title">
+                  04. Escudo de Proteção (DR/DPS)
+                </h3>
+                <p class="services__card-desc">
+                  Surtos de tensão queimam eletrônicos caros. Instalamos as
+                  barreiras obrigatórias (DR e DPS) para que sua família circule
+                  em paz.
+                </p>
+              </div>
+              <div class="services__card-image">
+                <picture>
+                  <source
+                    srcset="assets/media/img/servico-seguranca.avif"
+                    type="image/avif"
+                  />
+                  <source
+                    srcset="assets/media/img/servico-seguranca.webp"
+                    type="image/webp"
+                  />
+                  <img
+                    src="assets/media/img/servico-seguranca.jpg"
+                    alt="Proteção DR e DPS"
+                    loading="lazy"
+                    decoding="async"
+                    width="800"
+                    height="600"
+                  />
+                </picture>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="trust" id="sobre" aria-labelledby="trust-title">
+        <div class="trust__container">
+          <div class="trust__sidebar scroll-reveal">
+            <h2 class="trust__title" id="trust-title">
+              Por que residências de alto padrão exigem especialistas?
+            </h2>
+            <p class="trust__text">
+              Substituímos a cultura do "reparo provisório" por engenharia
+              preventiva, garantindo um ambiente seguro, valorizado e
+              tecnológico.
+            </p>
+            <div class="trust__cta-box">
+              <a
+                href="https://wa.me/5543974006688"
+                id="cta-trust-whats"
+                class="trust__link track-conversion-btn"
+                data-conversion="whatsapp_lead"
+                data-location="trust_section"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Analisar o potencial do meu imóvel →
+              </a>
+            </div>
+          </div>
+
+          <div class="trust__grid">
+            <article class="trust__card scroll-reveal">
+              <div class="trust__icon-wrapper">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <path
+                    d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"
+                  ></path>
+                  <polyline points="14 2 14 8 20 8"></polyline>
+                  <line x1="16" y1="13" x2="8" y2="13"></line>
+                  <line x1="16" y1="17" x2="8" y2="17"></line>
+                  <polyline points="10 9 9 9 8 9"></polyline>
+                </svg>
+              </div>
+              <h3 class="trust__card-title">Adesão Total à NBR 5410</h3>
+              <p class="trust__card-desc">
+                Cada cabo dimensionado e disjuntor instalado segue a legislação
+                nacional, blindando sua casa contra perícias.
+              </p>
+            </article>
+
+            <article class="trust__card scroll-reveal">
+              <div class="trust__icon-wrapper">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <path d="m3 21 1.9-1.9"></path>
+                  <path d="M20.9 5.1 18.9 3.1"></path>
+                  <path d="m9 21 3-3"></path>
+                  <path d="m14 16 3-3"></path>
+                  <path d="m18 12 3-3"></path>
+                  <path d="m19 10-4 4"></path>
+                  <path d="m5 19 4-4"></path>
+                  <path d="M14 4a6 6 0 0 1 6 6"></path>
+                </svg>
+              </div>
+              <h3 class="trust__card-title">Preservação do Seu Lar</h3>
+              <p class="trust__card-desc">
+                Utilizamos técnicas de intervenção mínima, proteções plásticas e
+                limpeza diária para não impactar sua rotina.
+              </p>
+            </article>
+
+            <article class="trust__card scroll-reveal">
+              <div class="trust__icon-wrapper">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <path d="M5 12h14"></path>
+                  <path d="m12 5 7 7-7 7"></path>
+                </svg>
+              </div>
+              <h3 class="trust__card-title">Retrofit Sem Quebra-Quebra</h3>
+              <p class="trust__card-desc">
+                Especialistas em protocolos sem fio. Transformamos interruptores
+                comuns em teclas inteligentes sem gerar entulho.
+              </p>
+            </article>
+
+            <article class="trust__card scroll-reveal">
+              <div class="trust__icon-wrapper">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                </svg>
+              </div>
+              <h3 class="trust__card-title">Responsabilidade Documentada</h3>
+              <p class="trust__card-desc">
+                A entrega acompanha laudo, testes de estresse da rede e garantia
+                técnica documentada.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section
+        class="portfolio"
+        id="portfolio"
+        aria-labelledby="portfolio-title"
+      >
+        <div class="portfolio__container">
+          <header class="portfolio__header scroll-reveal">
+            <h2 class="portfolio__title" id="portfolio-title">
+              O padrão VMG de excelência.
+            </h2>
+            <p class="portfolio__subtitle">
+              O que os olhos não veem, a nossa engenharia garante. Observe a
+              transformação de infraestruturas de risco em centrais blindadas.
+            </p>
+          </header>
+
+          <div class="portfolio__content">
+            <div class="portfolio__slider-col scroll-reveal">
+              <h3 class="portfolio__slider-title">
+                Auditoria <span>Visual</span>
+              </h3>
+
+              <div class="portfolio__comparison-wrapper">
+                <figure class="portfolio__comparison" id="portfolio-comparison">
+                  <picture>
+                    <source
+                      srcset="assets/media/img/projeto-depois.avif"
+                      type="image/avif"
+                    />
+                    <source
+                      srcset="assets/media/img/projeto-depois.webp"
+                      type="image/webp"
+                    />
+                    <img
+                      src="assets/media/img/projeto-depois.jpg"
+                      alt="Quadro elétrico modernizado"
+                      class="portfolio__img-after"
+                      loading="lazy"
+                      decoding="async"
+                      width="800"
+                      height="500"
+                      draggable="false"
+                    />
+                  </picture>
+
+                  <div class="portfolio__img-before-wrapper">
+                    <picture>
+                      <source
+                        srcset="assets/media/img/projeto-antes.avif"
+                        type="image/avif"
+                      />
+                      <source
+                        srcset="assets/media/img/projeto-antes.webp"
+                        type="image/webp"
+                      />
+                      <img
+                        src="assets/media/img/projeto-antes.jpg"
+                        alt="Situação de risco"
+                        class="portfolio__img-before"
+                        loading="lazy"
+                        decoding="async"
+                        width="800"
+                        height="500"
+                        draggable="false"
+                      />
+                    </picture>
+                  </div>
+
+                  <div class="portfolio__handle" aria-hidden="true">
+                    <span class="portfolio__handle-line"></span>
+                    <div class="portfolio__handle-circle">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="24"
+                        height="24"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="3"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                        focusable="false"
+                      >
+                        <path d="m18 8 4 4-4 4M6 8l-4 4 4 4"></path>
+                      </svg>
+                    </div>
+                    <span class="portfolio__handle-line"></span>
+                  </div>
+
+                  <span class="portfolio__label portfolio__label--before"
+                    >Risco Oculto</span
+                  >
+                  <span class="portfolio__label portfolio__label--after"
+                    >Padrão VMG</span
+                  >
+                </figure>
+              </div>
+            </div>
+
+            <div class="portfolio__grid scroll-reveal">
+              <h3 class="portfolio__grid-title">Galeria de Entregas</h3>
+              <div class="portfolio__thumbs">
+                <figure class="portfolio__thumb">
+                  <picture>
+                    <source
+                      srcset="assets/media/img/thumb-1.avif"
+                      type="image/avif"
+                    />
+                    <source
+                      srcset="assets/media/img/thumb-1.webp"
+                      type="image/webp"
+                    />
+                    <img
+                      src="assets/media/img/thumb-1.jpg"
+                      alt="Projeto luminotécnico no gesso"
+                      loading="lazy"
+                      decoding="async"
+                      width="400"
+                      height="400"
+                    />
+                  </picture>
+                  <figcaption>Design Luminoso</figcaption>
+                </figure>
+                <figure class="portfolio__thumb">
+                  <picture>
+                    <source
+                      srcset="assets/media/img/thumb-2.avif"
+                      type="image/avif"
+                    />
+                    <source
+                      srcset="assets/media/img/thumb-2.webp"
+                      type="image/webp"
+                    />
+                    <img
+                      src="assets/media/img/thumb-2.jpg"
+                      alt="Motorização de cortinas"
+                      loading="lazy"
+                      decoding="async"
+                      width="400"
+                      height="400"
+                    />
+                  </picture>
+                  <figcaption>Motorização</figcaption>
+                </figure>
+                <figure class="portfolio__thumb">
+                  <picture>
+                    <source
+                      srcset="assets/media/img/thumb-3.avif"
+                      type="image/avif"
+                    />
+                    <source
+                      srcset="assets/media/img/thumb-3.webp"
+                      type="image/webp"
+                    />
+                    <img
+                      src="assets/media/img/thumb-3.jpg"
+                      alt="Adequação de prumada predial"
+                      loading="lazy"
+                      decoding="async"
+                      width="400"
+                      height="400"
+                    />
+                  </picture>
+                  <figcaption>Robustez Predial</figcaption>
+                </figure>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="reviews scroll-reveal"
+        id="depoimentos"
+        aria-labelledby="reviews-title"
+      >
+        <div class="reviews__container">
+          <header class="reviews__header">
+            <div class="reviews__google-brand">
+              <svg
+                viewBox="0 0 24 24"
+                width="32"
+                height="32"
+                xmlns="http://www.w3.org/2000/svg"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path
+                  d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"
+                  fill="#4285F4"
+                />
+                <path
+                  d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"
+                  fill="#34A853"
+                />
+                <path
+                  d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z"
+                  fill="#FBBC05"
+                />
+                <path
+                  d="M12 5.38c1.62 0 3.06.56 4.21 1.66l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"
+                  fill="#EA4335"
+                />
+              </svg>
+              <div class="reviews__rating-info">
+                <h2 class="reviews__title" id="reviews-title">
+                  Reputação Verificada
+                </h2>
+                <div class="reviews__stars-main">
+                  <span class="reviews__score">5.0</span>
+                  <div class="reviews__stars-row" aria-hidden="true"></div>
+                  <span class="reviews__count">Avaliações públicas</span>
+                </div>
+              </div>
+            </div>
+            <a
+              href="#"
+              target="_blank"
+              aria-label="Ver todas as avaliações no Google Meu Negócio"
+              class="reviews__button"
+              >Auditar no Google</a
+            >
+          </header>
+
+          <div class="reviews__carousel" id="reviews-carousel">
+            <article
+              class="reviews__card"
+              itemscope
+              itemtype="http://schema.org/Review"
+            >
+              <div class="reviews__card-header">
+                <div class="reviews__avatar" aria-hidden="true">R</div>
+                <div class="reviews__author-meta">
+                  <span class="reviews__author-name" itemprop="author"
+                    >Ricardo Santos</span
+                  >
+                  <span class="reviews__author-status"
+                    >Local Guide • 12 fotos</span
+                  >
+                </div>
+              </div>
+              <div
+                class="reviews__stars-card"
+                itemprop="reviewRating"
+                itemscope
+                itemtype="http://schema.org/Rating"
+              >
+                <meta itemprop="ratingValue" content="5" />
+              </div>
+              <p class="reviews__text" itemprop="reviewBody">
+                "Serviço impecável. Automatizaram toda a iluminação da minha
+                casa e o quadro elétrico ficou extremamente organizado.
+                Recomendo pela limpeza e pontualidade."
+              </p>
+              <span class="reviews__date">Há 2 semanas</span>
+            </article>
+
+            <article
+              class="reviews__card"
+              itemscope
+              itemtype="http://schema.org/Review"
+            >
+              <div class="reviews__card-header">
+                <div
+                  class="reviews__avatar reviews__avatar--blue"
+                  aria-hidden="true"
+                >
+                  M
+                </div>
+                <div class="reviews__author-meta">
+                  <span class="reviews__author-name" itemprop="author"
+                    >Mariana Oliveira</span
+                  >
+                  <span class="reviews__author-status"
+                    >Avaliação verificada</span
+                  >
+                </div>
+              </div>
+              <div
+                class="reviews__stars-card"
+                itemprop="reviewRating"
+                itemscope
+                itemtype="http://schema.org/Rating"
+              >
+                <meta itemprop="ratingValue" content="5" />
+              </div>
+              <p class="reviews__text" itemprop="reviewBody">
+                "Tinha receio de quebrar paredes para colocar Alexa, mas eles
+                fizeram tudo sem sujeira e com tecnologia sem fio. Excelente
+                atendimento."
+              </p>
+              <span class="reviews__date">Há 1 mês</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="faq" id="faq" aria-labelledby="faq-title">
+        <div class="faq__container">
+          <header class="faq__header">
+            <span class="faq__badge">Transparência Técnica</span>
+            <h2 class="faq__title" id="faq-title">
+              Suas dúvidas, respondidas com precisão.
+            </h2>
+            <p class="faq__subtitle">
+              Respostas diretas sobre viabilidade de projeto, segurança contra
+              incêndios elétricos e modernização de infraestruturas.
+            </p>
+          </header>
+
+          <div class="faq__wrapper">
+            <nav class="faq__nav" aria-label="Categorias de dúvidas frequentes">
+              <button class="faq__nav-btn is-active" data-filter="all">
+                💡 Todas
+              </button>
+              <button class="faq__nav-btn" data-filter="eletrica">
+                ⚡ Engenharia
+              </button>
+              <button class="faq__nav-btn" data-filter="automacao">
+                🤖 Integrações
+              </button>
+              <button class="faq__nav-btn" data-filter="seguranca">
+                🛡️ Garantias
+              </button>
+              <button class="faq__nav-btn" data-filter="financeiro">
+                💰 Investimento
+              </button>
+            </nav>
+
+            <div class="faq__content">
+              <details class="faq__item" data-category="eletrica">
+                <summary class="faq__question">
+                  Meu imóvel é antigo. Preciso quebrar todas as paredes para
+                  modernizar?
+                </summary>
+                <div class="faq__answer">
+                  <p>
+                    Na esmagadora maioria dos casos, não. Empregamos
+                    metodologias não-destrutivas de passagem de cabos e
+                    utilizamos módulos wireless instalados nas caixas de
+                    passagem existentes, preservando o acabamento do seu imóvel.
+                  </p>
+                </div>
+              </details>
+
+              <details class="faq__item" data-category="eletrica">
+                <summary class="faq__question">
+                  O que é o dispositivo DR e por que ele previne acidentes
+                  fatais?
+                </summary>
+                <div class="faq__answer">
+                  <p>
+                    O DR (Diferencial Residual) atua como um "salva-vidas
+                    eletrônico". Ele monitora fugas microscópicas de energia e
+                    desliga o circuito em milissegundos caso uma criança ou
+                    adulto sofra um choque. É mandatório pelas normativas de
+                    segurança.
+                  </p>
+                </div>
+              </details>
+
+              <details class="faq__item" data-category="automacao">
+                <summary class="faq__question">
+                  Os interruptores físicos continuam funcionando com a
+                  automação?
+                </summary>
+                <div class="faq__answer">
+                  <p>
+                    Absolutamente. A automação bem feita soma opções, não as
+                    retira. Se o Wi-Fi falhar, seus interruptores físicos
+                    tradicionais continuarão acionando as luzes normalmente,
+                    garantindo que você nunca fique no escuro.
+                  </p>
+                </div>
+              </details>
+
+              <details class="faq__item" data-category="seguranca">
+                <summary class="faq__question">
+                  Como funciona o respaldo técnico após a finalização da obra?
+                </summary>
+                <div class="faq__answer">
+                  <p>
+                    Entregamos mais que fios ligados. Emitimos termo formal de
+                    garantia sob todos os serviços prestados, juntamente com
+                    testes de aferimento de aterramento para validar a
+                    eficiência real do sistema instalado.
+                  </p>
+                </div>
+              </details>
+
+              <details class="faq__item" data-category="financeiro">
+                <summary class="faq__question">
+                  Como é estruturado o faturamento de grandes projetos
+                  residenciais?
+                </summary>
+                <div class="faq__answer">
+                  <p>
+                    Operamos com transparência total. O orçamento isola custos
+                    de materiais de alto padrão e a mão de obra especializada.
+                    Aceitamos faturamentos parcelados no cartão de crédito e
+                    oferecemos negociações diretas para pagamentos via PIX.
+                  </p>
+                </div>
+              </details>
+
+              <div class="faq__help-card">
+                <p>O seu projeto possui especificidades não listadas acima?</p>
+                <a
+                  href="https://wa.me/5543974006688?text=Estava%20lendo%20o%20FAQ%20e%20fiquei%20com%20uma%20d%C3%BAvida%20espec%C3%ADfica%20sobre%20meu%20projeto%20em%20Londrina."
+                  id="cta-faq-whats"
+                  class="faq__help-link track-conversion-btn"
+                  data-conversion="whatsapp_lead"
+                  data-location="faq_section"
+                  data-tracker="frontlab-analytics-v1"
+                  aria-label="Tirar dúvida diretamente com o especialista via WhatsApp"
+                  >Tirar Dúvida Diretamente com o Especialista</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer
+      class="footer"
+      itemscope
+      itemtype="https://schema.org/LocalBusiness"
+    >
+      <div class="footer__container">
+        <div class="footer__grid">
+          <div class="footer__col footer__col--brand">
+            <a href="#" class="footer__logo">
+              <span itemprop="name">VMG ELETRIKA</span>
+            </a>
+            <p class="footer__mission" itemprop="description">
+              Sua casa blindada e inteligente. Transformamos imóveis através de
+              uma engenharia elétrica rigorosa, entregando previsibilidade,
+              segurança patrimonial e conforto absoluto em Londrina e região.
+            </p>
+            <div class="footer__social">
+              <a
+                href="#"
+                aria-label="Acessar nosso Instagram"
+                class="footer__social-link"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  width="24"
+                  height="24"
+                  fill="currentColor"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <nav class="footer__col">
+            <h3 class="footer__title">Navegação Técnica</h3>
+            <ul class="footer__list">
+              <li><a href="#inicio">Início</a></li>
+              <li><a href="#automacao">Ecossistema Inteligente</a></li>
+              <li><a href="#servicos">Projetos de Engenharia</a></li>
+              <li><a href="#portfolio">Estudos de Caso</a></li>
+              <li><a href="#faq">Central de Dúvidas</a></li>
+            </ul>
+          </nav>
+
+          <nav class="footer__col">
+            <h3 class="footer__title">Expertise</h3>
+            <ul class="footer__list">
+              <li><a href="#servicos">Retrofit de Quadros (QDC)</a></li>
+              <li><a href="#servicos">Iluminação Estratégica</a></li>
+              <li><a href="#automacao">Automação Sem Fio</a></li>
+              <li><a href="#servicos">Prumadas Prediais</a></li>
+              <li><a href="#servicos">Projetos Luminotécnicos</a></li>
+            </ul>
+          </nav>
+
+          <nav class="footer__col">
+            <h3 class="footer__title">Compromisso Legal</h3>
+            <ul class="footer__list">
+              <li><a href="termos/nbr5410.html">Adequação NBR 5410</a></li>
+              <li><a href="termos/privacidade.html">Privacidade</a></li>
+              <li><a href="termos/termos.html">Termo de Garantia</a></li>
+              <li><a href="#">Acionar Engenharia</a></li>
+            </ul>
+          </nav>
+
+          <div class="footer__col footer__col--contact">
+            <h3 class="footer__title">Atendimento Direto</h3>
+            <address class="footer__address">
+              <p
+                itemprop="address"
+                itemscope
+                itemtype="https://schema.org/PostalAddress"
+              >
+                <span itemprop="streetAddress">Atendendo com exclusividade</span
+                ><br />
+                <span itemprop="addressLocality">Londrina</span> e
+                <span itemprop="addressRegion">Região (PR)</span>
+              </p>
+              <p class="footer__contact-info">
+                <a
+                  href="https://wa.me/5543974006688"
+                  id="cta-footer-whats"
+                  class="track-conversion-btn"
+                  data-conversion="whatsapp_lead"
+                  data-location="footer_address"
+                  data-tracker="frontlab-analytics-v1"
+                  aria-label="Ligar ou mandar mensagem via WhatsApp para (43) 97400-6688"
+                  itemprop="telephone"
+                  >(43) 97400-6688</a
+                ><br />
+                <a
+                  href="mailto:vmg.eletrika@gmail.com"
+                  itemprop="email"
+                  aria-label="Enviar email para vmg.eletrika@gmail.com"
+                  >vmg.eletrika@gmail.com</a
+                >
+              </p>
+              <div class="footer__status">
+                <span class="status-dot status-dot--online"></span>
+                Agenda Aberta para Avaliações
+              </div>
+            </address>
+          </div>
+        </div>
+        <div class="footer__trust-seals">
+          <div class="footer__payments">
+            <img
+              src="assets/media/svg/pix.svg"
+              alt="Logotipo Pix"
+              title="Pagamento Imediato via Pix"
+            />
+            <img
+              src="assets/media/svg/mastercard.svg"
+              alt="Logotipo Mastercard"
+              title="Parcelamento Mastercard"
+            />
+            <img
+              src="assets/media/svg/visa.svg"
+              alt="Logotipo Visa"
+              title="Parcelamento Visa"
+            />
+          </div>
+          <div class="footer__warranty">
+            <svg
+              viewBox="0 0 24 24"
+              width="18"
+              height="18"
+              fill="currentColor"
+              aria-hidden="true"
+            >
+              <path
+                d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"
+              />
+            </svg>
+            <span>Instalação Homologada & Documentada</span>
+          </div>
+        </div>
+        <div class="footer__bottom">
+          <div class="footer__copyright">
+            © <span id="current-year">2026</span> VMG Eletrika. Todos os
+            direitos reservados.
+          </div>
+          <div class="footer__credits">
+            Desenvolvido por
+            <a
+              href="https://frontlabstudio.com.br/"
+              target="_blank"
+              rel="noopener"
+              >Frontlab Studio</a
+            >
+          </div>
+        </div>
+      </div>
+    </footer>
+    <aside
+      class="cookie-banner"
+      id="cookie-consent-banner"
+      role="dialog"
+      aria-labelledby="cookie-title"
+      aria-describedby="cookie-desc"
+      aria-hidden="true"
+    >
+      <div class="cookie-banner__container">
+        <div class="cookie-banner__content">
+          <h2 class="cookie-banner__title" id="cookie-title">
+            Privacidade & Engenharia Segura
+          </h2>
+          <p class="cookie-banner__description" id="cookie-desc">
+            Assim como nossos projetos seguem a <strong>NBR 5410</strong>, nosso
+            site respeita sua privacidade. Utilizamos cookies para otimizar sua
+            experiência e garantir a segurança da navegação. Ao continuar, você
+            concorda com nossa
+            <a href="termos/privacidade.html" class="cookie-banner__link"
+              >Política de Privacidade</a
+            >
+            e
+            <a href="termos/termos.html" class="cookie-banner__link"
+              >Termos de Garantia</a
+            >.
+          </p>
+        </div>
+
+        <div class="cookie-banner__actions">
+          <button
+            type="button"
+            class="cookie-banner__button cookie-banner__button--secondary"
+            id="cookie-settings-btn"
+            aria-label="Personalizar preferências de cookies"
+          >
+            Preferências
+          </button>
+          <button
+            type="button"
+            class="cookie-banner__button cookie-banner__button--primary"
+            id="cookie-accept-btn"
+            aria-label="Aceitar todos os cookies e fechar aviso"
+          >
+            Aceitar Tudo
+          </button>
+        </div>
+      </div>
+    </aside>
+  </body>
+</html>

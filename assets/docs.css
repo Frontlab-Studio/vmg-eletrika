@@ -1,0 +1,525 @@
+:root {
+  --cor-fundo: #0b0f19;
+  --cor-texto: #f3f4f6;
+  --cor-texto-muted: #9ca3af;
+  --cor-primaria: #00d4ff;
+  --cor-detalhe: #fbbf24;
+
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-serif: "Outfit", system-ui, sans-serif;
+  --font-main: var(--font-sans);
+  --font-heading: var(--font-serif);
+
+  --glass-bg: rgba(255, 255, 255, 0.03);
+  --glass-border: rgba(255, 255, 255, 0.08);
+  --glass-blur: blur(20px);
+
+  --container-max: 1200px;
+  --espaco-xs: clamp(0.5rem, 0.8vw, 0.75rem);
+  --espaco-sm: clamp(0.75rem, 1.2vw, 1rem);
+  --espaco-md: clamp(1rem, 2vw, 1.5rem);
+  --espaco-lg: clamp(2rem, 4vw, 3rem);
+  --espaco-xl: clamp(4rem, 8vw, 6rem);
+
+  /* Variáveis Exclusivas para Leitura Técnica (Editorial UI) */
+  --leitura-max-width: 70ch; /* Medida exata para evitar fadiga ocular (60-75 caracteres por linha) */
+  --sidebar-width: 320px;
+
+  /* Escala de Tipografia Fluida (dispensa media queries complexas) */
+  --tamanho-fonte-leitura: clamp(1rem, 0.9vw + 0.5rem, 1.125rem);
+  --line-height-leitura: 1.75;
+  --espaco-paragrafo: 1.5rem;
+
+  /* Herança e ajuste de cores do global.css para maior contraste na leitura */
+  --cor-bg-docs: var(--cor-fundo);
+  --cor-borda-docs: rgba(255, 255, 255, 0.08);
+}
+
+/* ==========================================
+   FUNDAÇÃO DO LAYOUT EDITORIAL (DESKTOP-FIRST)
+   ========================================== */
+
+.docs-layout {
+  display: grid;
+  grid-template-columns: var(--sidebar-width) 1fr;
+  gap: var(--espaco-xl);
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: var(--espaco-xl) var(--espaco-md);
+  align-items: start;
+}
+
+/* Otimização de renderização (Core Web Vitals) para textos longos */
+.docs-content {
+  content-visibility: auto;
+  contain-intrinsic-size: 1000px; /* Diz ao navegador o tamanho estimado antes da renderização */
+  max-width: var(--leitura-max-width);
+  width: 100%;
+}
+
+/* Tipografia de Base do Documento */
+.docs-content p {
+  font-family: var(--font-main);
+  font-size: var(--tamanho-fonte-leitura);
+  line-height: var(--line-height-leitura);
+  color: var(--cor-texto-muted);
+  margin-bottom: var(--espaco-paragrafo);
+  text-wrap: pretty; /* CSS moderno: evita viúvas e órfãs isoladas no fim dos parágrafos */
+}
+
+/* ==========================================
+   SISTEMA DE RESPONSIVIDADE (MAX-WIDTH)
+   ========================================== */
+
+@media (max-width: 1024px) {
+  .docs-layout {
+    /* Colapsa o Grid de duas colunas para uma coluna única (Stack) */
+    grid-template-columns: 1fr;
+    gap: var(--espaco-lg);
+    padding: var(--espaco-lg) var(--espaco-md);
+  }
+
+  :root {
+    /* Ajuste fino de leitura para telas menores */
+    --line-height-leitura: 1.65;
+  }
+}
+/* ==========================================
+   ETAPA 2: HERO (LCP) E ÍNDICE SEMÂNTICO
+   ========================================== */
+
+/* --- HERO DO DOCUMENTO --- */
+.docs-hero {
+  padding: var(--espaco-xl) var(--espaco-md) var(--espaco-lg);
+  background: linear-gradient(
+    to bottom,
+    var(--cor-fundo) 0%,
+    rgba(0, 212, 255, 0.03) 100%
+  );
+  border-bottom: 1px solid var(--cor-borda-docs);
+}
+
+.docs-hero__container {
+  max-width: var(--container-max);
+  margin: 0 auto;
+}
+
+.docs-hero__badge {
+  display: inline-block;
+  font-family: var(--font-main);
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--cor-detalhe); /* Amarelo detalhe do global.css */
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  margin-bottom: var(--espaco-sm);
+}
+
+.docs-hero__title {
+  font-family: var(--font-heading);
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 800;
+  color: var(--cor-texto);
+  line-height: 1.1;
+  margin: 0 0 var(--espaco-sm) 0;
+  text-wrap: balance; /* Previne linhas orfãs em títulos grandes */
+}
+
+.docs-hero__subtitle {
+  font-family: var(--font-main);
+  font-size: clamp(1.125rem, 2vw, 1.25rem);
+  color: var(--cor-texto-muted);
+  max-width: 800px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* --- SIDEBAR & ÍNDICE (TOC) --- */
+.docs-sidebar {
+  position: sticky;
+  top: 100px; /* Compensa a altura do Header global para não sobrepor */
+  align-self: start; /* Regra de Ouro: Necessário para o position: sticky funcionar dentro do CSS Grid */
+  z-index: 10;
+}
+
+.docs-toc {
+  background: var(--glass-bg);
+  border: 1px solid var(--cor-borda-docs);
+  border-radius: 12px;
+  padding: var(--espaco-md);
+  transition: border-color 0.3s ease;
+}
+
+/* Customização do <details> nativo */
+.docs-toc > summary {
+  list-style: none; /* Remove seta padrão no Firefox */
+}
+.docs-toc > summary::-webkit-details-marker {
+  display: none; /* Remove seta padrão no Chrome/Safari */
+}
+
+.docs-toc__title {
+  font-family: var(--font-heading);
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--cor-texto);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0;
+  padding: 4px 0;
+}
+
+/* Seta minimalista customizada */
+.docs-toc__title::after {
+  content: "↓";
+  font-family: var(--font-main);
+  color: var(--cor-primaria);
+  transition: transform 0.3s ease;
+}
+
+.docs-toc[open] .docs-toc__title::after {
+  transform: rotate(180deg);
+}
+
+.docs-toc__nav {
+  margin-top: var(--espaco-md);
+  border-top: 1px solid var(--cor-borda-docs);
+  padding-top: var(--espaco-sm);
+  animation: fade-in-toc 0.4s ease-out; /* Transição suave nativa ao abrir */
+}
+
+@keyframes fade-in-toc {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.docs-toc__list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.docs-toc__link {
+  font-family: var(--font-main);
+  font-size: 0.95rem;
+  color: var(--cor-texto-muted);
+  text-decoration: none;
+  transition:
+    color 0.2s ease,
+    transform 0.2s ease;
+  display: block;
+}
+
+.docs-toc__link:hover,
+.docs-toc__link:focus-visible {
+  color: var(--cor-primaria);
+  transform: translateX(4px); /* Micro-interação de convite ao clique */
+}
+
+/* Classe utilitária para o Intersection Observer (Etapa 4) */
+.docs-toc__link.is-active {
+  color: var(--cor-primaria);
+  font-weight: 600;
+}
+
+/* ==========================================
+   MEDIA QUERIES - ÍNDICE MOBILE
+   ========================================== */
+@media (max-width: 1024px) {
+  .docs-sidebar {
+    position: static; /* Desativa o sticky para fluir no topo da tela */
+    width: 100%;
+  }
+
+  .docs-toc {
+    /* No mobile, o sumário se comporta como um botão expansível */
+    padding: var(--espaco-sm) var(--espaco-md);
+    background: transparent;
+  }
+
+  .docs-toc__title {
+    font-size: 1.25rem;
+  }
+}
+
+/* ==========================================
+   ETAPA 3: MOTOR TEXTUAL (H2, LISTAS, QUOTES, TABLES)
+   ========================================== */
+
+.docs-section {
+  margin-bottom: var(--espaco-xl);
+}
+
+.docs-title-h2 {
+  font-family: var(--font-heading);
+  font-size: clamp(1.75rem, 3vw, 2.25rem);
+  font-weight: 700;
+  color: var(--cor-texto);
+  margin-bottom: var(--espaco-md);
+  padding-top: var(--espaco-md);
+  border-top: 1px solid var(--cor-borda-docs);
+}
+
+/* --- ESTILIZAÇÃO DE CITAÇÕES (BLOCKQUOTE) --- */
+.docs-quote {
+  margin: var(--espaco-lg) 0;
+  padding: var(--espaco-md) var(--espaco-lg);
+  border-left: 4px solid var(--cor-primaria);
+  background: rgba(0, 212, 255, 0.03);
+  font-style: italic;
+  border-radius: 0 8px 8px 0;
+}
+
+.docs-quote cite {
+  display: block;
+  margin-top: 10px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--cor-texto-muted);
+  font-style: normal;
+  text-transform: uppercase;
+}
+
+/* --- LISTAS TÉCNICAS --- */
+.docs-list {
+  list-style: none;
+  padding-left: 20px;
+  margin-bottom: var(--espaco-md);
+}
+
+.docs-list li {
+  position: relative;
+  font-family: var(--font-main);
+  font-size: var(--tamanho-fonte-leitura);
+  color: var(--cor-texto-muted);
+  margin-bottom: 12px;
+  padding-left: 15px;
+}
+
+.docs-list li::before {
+  content: "→";
+  position: absolute;
+  left: -15px;
+  color: var(--cor-primaria);
+  font-weight: 700;
+}
+
+/* --- TABELAS TÉCNICAS RESPONSIVAS --- */
+.docs-table-wrapper {
+  width: 100%;
+  overflow-x: auto; /* Scroll horizontal passivo para mobile */
+  margin: var(--espaco-lg) 0;
+  border-radius: 12px;
+  border: 1px solid var(--cor-borda-docs);
+  -webkit-overflow-scrolling: touch;
+}
+
+.docs-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: var(--font-main);
+  font-size: 0.95rem;
+  text-align: left;
+  min-width: 600px; /* Garante que a tabela não "esprema" o texto no mobile */
+}
+
+.docs-table th {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 16px;
+  color: var(--cor-texto);
+  font-weight: 700;
+  border-bottom: 2px solid var(--cor-primaria);
+}
+
+.docs-table td {
+  padding: 16px;
+  color: var(--cor-texto-muted);
+  border-bottom: 1px solid var(--cor-borda-docs);
+  line-height: 1.5;
+}
+
+.docs-table tr:last-child td {
+  border-bottom: none;
+}
+
+.docs-table tr:hover td {
+  background: rgba(0, 212, 255, 0.02);
+}
+
+/* Estilização para o leitor de tela e impressão */
+@media print {
+  .docs-section {
+    page-break-inside: avoid;
+  }
+  .docs-title-h2 {
+    border-top: 2px solid #000;
+    color: #000;
+  }
+  .docs-quote {
+    border-left-color: #000;
+    background: #fff;
+  }
+}
+
+/* ==========================================
+   ETAPA 4: FAQ SEMÂNTICO E CAIXA DE CONVERSÃO
+   ========================================== */
+
+/* --- FAQ TÉCNICO (Acordeão Nativo) --- */
+.docs-faq {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espaco-sm);
+  margin-top: var(--espaco-md);
+}
+
+.docs-faq__item {
+  background: var(--glass-bg);
+  border: 1px solid var(--cor-borda-docs);
+  border-radius: 8px;
+  transition: border-color 0.3s ease;
+}
+
+.docs-faq__item[open] {
+  border-color: var(--cor-primaria);
+}
+
+.docs-faq__question {
+  padding: 18px 24px;
+  font-family: var(--font-heading);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--cor-texto);
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.docs-faq__question::-webkit-details-marker {
+  display: none;
+}
+
+.docs-faq__question::after {
+  content: "+";
+  color: var(--cor-primaria);
+  font-size: 1.5rem;
+  font-weight: 300;
+  transition: transform 0.3s ease;
+}
+
+.docs-faq__item[open] .docs-faq__question::after {
+  transform: rotate(45deg);
+}
+
+.docs-faq__answer {
+  padding: 0 24px 24px 24px;
+  color: var(--cor-texto-muted);
+  line-height: 1.6;
+  font-family: var(--font-main);
+  animation: slideDown 0.3s ease-out;
+}
+
+/* --- CAIXA DE CONVERSÃO (CTA) --- */
+.docs-cta {
+  margin-top: var(--espaco-xl);
+  padding: var(--espaco-lg);
+  background: linear-gradient(
+    135deg,
+    rgba(0, 212, 255, 0.05) 0%,
+    rgba(11, 15, 25, 0.8) 100%
+  );
+  border: 1px solid var(--cor-primaria);
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--espaco-lg);
+  flex-wrap: wrap;
+}
+
+.docs-cta__content {
+  flex: 1;
+  min-width: 250px;
+}
+
+.docs-cta__title {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--cor-texto);
+  margin: 0 0 8px 0;
+}
+
+.docs-cta__desc {
+  font-family: var(--font-main);
+  font-size: 0.95rem;
+  color: var(--cor-texto-muted);
+  margin: 0;
+  line-height: 1.5;
+}
+
+.docs-cta__button {
+  white-space: nowrap; /* Impede o botão de quebrar em duas linhas */
+}
+
+/* ==========================================
+   O PADRÃO STAFF ENGINEER: PRINT STYLESHEET
+   ========================================== */
+@media print {
+  /* Oculta tudo que não for o texto principal */
+  .header,
+  .docs-sidebar,
+  .docs-cta,
+  .footer {
+    display: none !important;
+  }
+
+  body {
+    background: #fff;
+    color: #000;
+  }
+
+  .docs-layout {
+    display: block; /* Remove o grid para impressão fluida */
+    padding: 0;
+  }
+
+  .docs-content {
+    max-width: 100%;
+  }
+
+  .docs-hero {
+    background: transparent;
+    border-bottom: 2px solid #000;
+    padding: 0 0 20px 0;
+    margin-bottom: 20px;
+  }
+
+  .docs-hero__title {
+    color: #000;
+  }
+
+  .docs-faq__item[open] {
+    border-color: #ccc;
+  }
+
+  /* Garante que links mostrem sua URL na impressão */
+  a[href^="http"]::after {
+    content: " (" attr(href) ")";
+    font-size: 0.8em;
+    color: #555;
+  }
+}
