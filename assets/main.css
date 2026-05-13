@@ -332,7 +332,7 @@
   }
 }
 
-@media (max-width: 875px) {
+@media (max-width: 920px) {
   .header__container {
     justify-content: space-between;
   }
